@@ -1,27 +1,19 @@
-# Minimal Mistakes remote theme starter
+# champaignengineering
 
-Click [**Use this template**](https://github.com/mmistakes/mm-github-pages-starter/generate) button above for the quickest method of getting started with the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).
+Dev site for Champaign Engineering & Sales, LLC, built with the
+[Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) remote theme
+(from `mmistakes/mm-github-pages-starter`).
 
-Contains basic configuration to get you a site with:
+Live dev URL: https://pspowell.github.io/champaignengineering/
 
-- Sample posts.
-- Sample top navigation.
-- Sample author sidebar with social links.
-- Sample footer links.
-- Paginated home page.
-- Archive pages for posts grouped by year, category, and tag.
-- Sample about page.
-- Sample 404 page.
-- Site wide search.
+- Pages: `index.md` (Home, splash layout), `_pages/services.md`, `_pages/about.md`, `_pages/contact.md`
+- Top nav: `_data/navigation.yml`
+- `baseurl: /champaignengineering` in `_config.yml` -- use `relative_url` for internal links
+- `_includes/head/custom.html` adds `noindex` -- remove when going to production
 
-Replace sample content with your own and [configure as necessary](https://mmistakes.github.io/minimal-mistakes/docs/configuration/).
+## Going to production (champaignengineering.com)
 
----
-
-## Troubleshooting
-
-If you have a question about using Jekyll, start a discussion on the [Jekyll Forum](https://talk.jekyllrb.com/) or [StackOverflow](https://stackoverflow.com/questions/tagged/jekyll). Other resources:
-
-- [Ruby 101](https://jekyllrb.com/docs/ruby-101/)
-- [Setting up a Jekyll site with GitHub Pages](https://jekyllrb.com/docs/github-pages/)
-- [Configuring GitHub Metadata](https://github.com/jekyll/github-metadata/blob/master/docs/configuration.md#configuration) to work properly when developing locally and avoid `No GitHub API authentication could be found. Some fields may be missing or have incorrect data.` warnings.
+1. Copy the hero image into `assets/images/office.jpg` and point `index.md` at it.
+2. Set `url: "https://www.champaignengineering.com"` and `baseurl: ""`.
+3. Remove the `noindex` meta tag.
+4. Add a `CNAME` file and update DNS (or deploy the built site to the existing host).
